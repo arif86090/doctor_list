@@ -1,0 +1,144 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* slick slider css import */
+@import "slick-carousel/slick/slick.css";
+@import "slick-carousel/slick/slick-theme.css";
+
+
+.search-btn{
+  background:#078ff7;
+  color: white;
+  font-weight: bold;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+
+}
+.search-btn button{
+  text:center
+}
+.service-img{
+
+}
+.service-img img{
+
+  height: 100%;
+  width: 100%;
+  height: 180px;
+  width: 180px;
+  background:#078ff7;
+  padding: 10px;
+  border-radius: 50%;
+  margin: auto;
+}
+
+.Service-btn{
+  border: 2px solid white;
+  padding:7px 12px;
+  border-radius:5px 10px;
+  cursor: pointer;
+
+}
+.Service-btn:hover{
+  background:#078ff7;
+  color:white;
+  border: 2px solid #078ff7;
+}
+.service-card {
+  background: #023154;
+ 
+}
+
+
+.Doctors-btn{
+  width:100% ;
+  background: #023154;
+  color: white;
+  border-radius:10px 20px;
+
+}
+.S-Doctors-img img{
+  height: 100%;
+  width: 100%;
+  height: 180px;
+  width: 180px;
+  background:#023154;
+  padding: 10px;
+  border-radius: 10px 30px;
+  margin: auto;
+}
+.S-Doctors-card{
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+  border-radius:10px 50px ;
+
+}
+.see-more-btn button{
+  background: #078ff7;
+  padding: 10px 40px;
+  color: white;
+  border-radius: 10px 20px;
+  margin-top: 30px;
+}
+
+
+/* doctors */
+
+.doctor-card{
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+}
+.doctor-img img{
+  height: 150px;
+  width: 150px;
+  background:#023154;
+  padding: 10px;
+  border-radius: 10px 30px;
+  margin: auto;
+}
+.doctorDetails-img img{
+  height: 150px;
+  width: 150px;
+  background:#023154;
+  padding: 10px;
+  border-radius: 10px 30px;
+  margin: auto;
+}
+
+
+/* blogs */
+
+.blog-heading-img {
+  height: 80px;
+  width: 80px;
+  
+}
+.blog-heading-img img{
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+
+}
+
+.diagonistic-card img{
+  height:250px;
+  width: 100%;
+}
+
+
+/* review */
+.review-card{
+  background: #F8FCFF;
+  
+ 
+}
+.review-btn{
+  background: transparent;
+  border: 2px solid #023154;
+  border-radius: 10px 20px;
+  padding: 20px;
+  
+}
+.review-btn:hover{
+  background: #023154;
+  color: white;
+}
